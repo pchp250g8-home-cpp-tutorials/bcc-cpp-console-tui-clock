@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.448,D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\File1.cpp=D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\Clock.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.338,D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\Clock.cbproj=D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\Clock.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.451,C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1.cbproj=D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\Clock.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.442,C:\Users\PC\Documents\Embarcadero\Studio\Projects\File1.cpp=D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\File1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.432,C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1PCH1.h=D:\Projects\Programming\CPP\BDS\Console\TUI\Clocks\ClockPCH1.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.167,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.282,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\File1.cpp</Transaction>
+    <Transaction>2025.12.18 15:05:33.447,=D:\Projects\Programming\CPP\BDS\Console\TUI\Clock\constream.hpp</Transaction>
+  </Transactions>
+</BorlandProject>
